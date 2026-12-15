@@ -1,0 +1,6 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.pt binary
+models/**/norm.json -text
+models/**/weapons.json -text

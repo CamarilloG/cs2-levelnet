@@ -1,0 +1,6 @@
+# 已验证环境为 Python 3.11。仅推理 .npz 时可只安装 numpy 和 torch。
+numpy==2.3.5
+torch==2.15.0
+pandas==2.3.3
+pyarrow==26.0.1
+demoparser2==0.42.2

@@ -1,0 +1,26 @@
+# 本地环境与输出
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.local/
+output/
+tmp/
+.env*
+*.log
+# 对局与预测不进模型仓库
+*.dem
+*.zip
+*.npz
+*.parquet
+*.json
+*.jsonl
+*.csv
+*.pt
+*.pth
+!models/v1-crop40/best.pt
+!models/v1-crop40/norm.json
+!models/v1-crop40/weapons.json
