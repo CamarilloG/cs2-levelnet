@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 500 118" role="img"><title>时序输入的视角编码与类别向量拼接，回合独立投影</title>
+<rect x="0" y="0" width="500" height="118" fill="#F3F7FA"/>
+<text x="14" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="700">观测单元</text>
+<text x="110" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="700">数值字段</text>
+<text x="207" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="700">角度变换后</text>
+<text x="312" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="700">类别嵌入</text>
+<text x="434" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="700">输入维度</text>
+<rect x="12" y="26" width="476" height="23" fill="#FFFFFF"/>
+<rect x="12" y="26" width="2.5" height="23" fill="#007875"/>
+<text x="22" y="41" text-anchor="start" fill="#007875" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.3" font-weight="700">轨迹点</text>
+<text x="125" y="41" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">30</text>
+<line x1="154" y1="37" x2="194" y2="37" stroke="#566C80" stroke-width="1"/>
+<line x1="190.8" y1="34.4" x2="194" y2="37" stroke="#566C80" stroke-width="1"/>
+<line x1="190.8" y1="39.6" x2="194" y2="37" stroke="#566C80" stroke-width="1"/>
+<text x="230" y="41" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">31</text>
+<text x="277" y="41" text-anchor="middle" fill="#566C80" font-family="Calibri,Arial,sans-serif" font-size="12" font-weight="700">+</text>
+<text x="328" y="41" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">16</text>
+<line x1="355" y1="37" x2="417" y2="37" stroke="#007875" stroke-width="1"/>
+<line x1="413.8" y1="34.4" x2="417" y2="37" stroke="#007875" stroke-width="1"/>
+<line x1="413.8" y1="39.6" x2="417" y2="37" stroke="#007875" stroke-width="1"/>
+<text x="452" y="41" text-anchor="middle" fill="#007875" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="11.3" font-weight="700">47</text>
+<rect x="12" y="56" width="476" height="23" fill="#FFFFFF"/>
+<rect x="12" y="56" width="2.5" height="23" fill="#AE4825"/>
+<text x="22" y="71" text-anchor="start" fill="#AE4825" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.3" font-weight="700">交火刻</text>
+<text x="125" y="71" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">30</text>
+<line x1="154" y1="67" x2="194" y2="67" stroke="#566C80" stroke-width="1"/>
+<line x1="190.8" y1="64.4" x2="194" y2="67" stroke="#566C80" stroke-width="1"/>
+<line x1="190.8" y1="69.6" x2="194" y2="67" stroke="#566C80" stroke-width="1"/>
+<text x="230" y="71" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">31</text>
+<text x="277" y="71" text-anchor="middle" fill="#566C80" font-family="Calibri,Arial,sans-serif" font-size="12" font-weight="700">+</text>
+<text x="328" y="71" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">16</text>
+<line x1="355" y1="67" x2="417" y2="67" stroke="#AE4825" stroke-width="1"/>
+<line x1="413.8" y1="64.4" x2="417" y2="67" stroke="#AE4825" stroke-width="1"/>
+<line x1="413.8" y1="69.6" x2="417" y2="67" stroke="#AE4825" stroke-width="1"/>
+<text x="452" y="71" text-anchor="middle" fill="#AE4825" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="11.3" font-weight="700">47</text>
+<rect x="12" y="86" width="476" height="23" fill="#FFFFFF"/>
+<rect x="12" y="86" width="2.5" height="23" fill="#505C9A"/>
+<text x="22" y="101" text-anchor="start" fill="#505C9A" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.3" font-weight="700">回合</text>
+<text x="125" y="101" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="10" font-weight="400">32</text>
+<line x1="154" y1="97" x2="220" y2="97" stroke="#566C80" stroke-width="0.75"/>
+<text x="276" y="100" text-anchor="middle" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.5" font-weight="400">直接投影</text>
+<line x1="332" y1="97" x2="417" y2="97" stroke="#566C80" stroke-width="1"/>
+<line x1="413.8" y1="94.4" x2="417" y2="97" stroke="#566C80" stroke-width="1"/>
+<line x1="413.8" y1="99.6" x2="417" y2="97" stroke="#566C80" stroke-width="1"/>
+<text x="452" y="101" text-anchor="middle" fill="#505C9A" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="11.3" font-weight="700">32</text>
+</svg>

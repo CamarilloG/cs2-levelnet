@@ -24,3 +24,10 @@ tmp/
 !models/v1-crop40/best.pt
 !models/v1-crop40/norm.json
 !models/v1-crop40/weapons.json
+
+!models/v1-full-e12/best.pt
+!models/v1-full-e12/weapons.json
+!models/v1-full-e12/norm.json
+!models/v1-5k-e12/best.pt
+!models/v1-5k-e12/weapons.json
+!models/v1-5k-e12/norm.json

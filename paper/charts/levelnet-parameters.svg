@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="216" viewBox="0 0 500 98" role="img"><title>按权重参数量绘制的整场融合、时序分支和其他模块构成</title>
+<rect x="0" y="0" width="500" height="98" fill="#F3F7FA"/>
+<rect x="12" y="14" width="253.50779062518563" height="30" fill="#112E48"/>
+<text x="139.05389531259283" y="33" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="10" font-weight="700">Transformer</text>
+<rect x="266.10779062518566" y="14" width="117.03589508819151" height="30" fill="#AE4825"/>
+<text x="324.92573816928143" y="33" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="10" font-weight="700">交火</text>
+<rect x="383.74368571337715" y="14" width="90.63259314904026" height="30" fill="#007875"/>
+<text x="429.35998228789725" y="33" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="10" font-weight="700">轨迹</text>
+<rect x="474.9762788624174" y="14" width="12.423721137582598" height="30" fill="#505C9A"/>
+<rect x="12" y="57" width="7" height="7" fill="#112E48"/>
+<text x="24" y="64" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.5" font-weight="400">整场融合</text>
+<text x="24" y="84" text-anchor="start" fill="#112E48" font-family="Calibri,Arial,sans-serif" font-size="14.3" font-weight="700">53.38%</text>
+<rect x="142" y="57" width="7" height="7" fill="#AE4825"/>
+<text x="154" y="64" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.5" font-weight="400">交火</text>
+<text x="154" y="84" text-anchor="start" fill="#AE4825" font-family="Calibri,Arial,sans-serif" font-size="14.3" font-weight="700">24.71%</text>
+<rect x="261" y="57" width="7" height="7" fill="#007875"/>
+<text x="273" y="64" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.5" font-weight="400">轨迹</text>
+<text x="273" y="84" text-anchor="start" fill="#007875" font-family="Calibri,Arial,sans-serif" font-size="14.3" font-weight="700">19.17%</text>
+<rect x="377" y="57" width="7" height="7" fill="#505C9A"/>
+<text x="389" y="64" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.5" font-weight="400">其余模块</text>
+<text x="389" y="84" text-anchor="start" fill="#505C9A" font-family="Calibri,Arial,sans-serif" font-size="14.3" font-weight="700">2.74%</text>
+</svg>

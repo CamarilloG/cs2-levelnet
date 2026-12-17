@@ -1,65 +1,60 @@
-# CS2 LevelNet
+# CS2 LevelNet · Elo prediction from a single demo
 
-**Mirage · v1-crop40 · 3,333,314 参数 · FP32 · 离线 CPU 推理**
+**Estimate each player’s pre-match 5E Elo from one Counter-Strike 2 replay.** LevelNet runs offline on a CPU. You supply a completed Mirage `.dem` file. No player account, match history or known ratings are required.
 
-用单场 CS2 录像估计每名玩家的 5E 赛前天梯分和同场相对分。无需账号、联网查询、历史战绩或已知 ELO。权重、标准化参数和类别词表随 Git 一起下载。
+[Download v1.0.0](https://github.com/CamarilloG/cs2-levelnet/releases/tag/v1.0.0) · [PDF](https://github.com/CamarilloG/cs2-levelnet/releases/download/v1.0.0/LevelNet-v1-CamarilloG.pdf) · [中文说明](README.zh-CN.md) · [Paper and six figures](paper/LevelNet.zh-CN.md) · [Citation](CITATION.cff) · [CamarilloG](https://github.com/CamarilloG)
 
-> 仅在荒漠迷城（`de_mirage`）优先排位上做过评估。分数是对赛前 ELO 的估计。单场结果无法判定真实长期实力、作弊或账号归属。
+**Licenses** · [Code and tests · Apache-2.0](LICENSE) · [Weights, vocabularies and normalization data · CC BY-NC 4.0](models/LICENSE) · [Report and figures · CC BY 4.0](paper/LICENSE)
 
-## 快速开始
+Use the pretrained models for noncommercial purposes only. [Attribution and scope](LICENSING.md)
 
-在 Windows PowerShell 中进入仓库目录。准备 Python 3.11 与一份解压后的本地 `.dem` 录像，将示例路径替换为实际文件。首次安装依赖需要联网。
+## Try it on a match
 
-```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe verify_model.py
-.\.venv\Scripts\python.exe -m levelnet "D:\Demos\match.dem" --output scores.json
-```
-
-在已激活的 Python 环境中也可以直接执行以下命令。省略 `--output` 时，结果写入标准输出。为避免覆盖，指定的 JSON 文件必须为新文件。
+Clone the repository or extract the full release ZIP. In a Python 3.11 virtual environment, run these commands from the project root. The example uses two synthetic players to check the installed model.
 
 ```bash
-python -m levelnet match.dem
-python -m levelnet match.dem --names --output local-review.json
-python -m levelnet match.npz --map de_mirage
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+python -m pip install -r requirements.txt
+python verify_model.py
+python -m levelnet.example
+```
+
+For a real match, supply a local, uncompressed 64-tick Mirage demo.
+
+```bash
+python -m levelnet match.dem --output scores.json
+```
+
+The CLI returns one JSON record per player, sorted by estimated Elo. `pred_elo` estimates the rating held before the match. `pred_rel` separately estimates the gap to the mean rating of eligible players in that match. The model sees the full replay, so both scores are retrospective estimates. Slots are local to a match. The default output omits player names and Steam IDs.
+
+## What does a duel add?
+
+A single match combines long stretches of movement with split-second duels. LevelNet samples movement at 8 Hz, preserves 64 Hz inputs around combat events and summarizes each round. A four-layer Transformer combines the three sequences for one player at a time.
+
+![LevelNet combines movement, combat clips and round summaries for two rating estimates](paper/charts/levelnet-architecture.svg)
+
+In separate training runs, removing combat clips raised test RMSE from 196.4 to 211.0 Elo compared with the full-round baseline. Training with all three branches and randomly sampling rounds reduced RMSE to 190.6. All three checkpoints below use the full match at inference.
+
+## Three v1 checkpoints
+
+| Checkpoint | Training matches | MAE ↓ | RMSE ↓ | Pearson r ↑ |
+|---|---:|---:|---:|---:|
+| [v1-crop40](models/v1-crop40/) · default | 8,962 | 148.0 | 190.6 | 0.890 |
+| [v1-full-e12](models/v1-full-e12/) · full rounds | 8,962 | 151.8 | 196.4 | 0.884 |
+| [v1-5k-e12](models/v1-5k-e12/) · smaller training set | 5,000 | 158.2 | 204.3 | 0.873 |
+
+```bash
+python -m levelnet match.dem --model v1-full-e12 --output baseline.json
+python -m levelnet match.dem --model v1-5k-e12 --output small.json
 python -m unittest discover -s tests -v
 ```
 
-- **录像**需为 64 tick、可解析正式回合的完整比赛文件。程序从文件头读取地图，拒绝其他地图。压缩包请在本地先解压。
-- **特征文件**仅接受同一提取器约定的 v1 NPZ。旧版未记录地图，核对来源后才可使用 `--map de_mirage`。参数无法覆盖已有地图名。
-- **隐私**默认只输出场内槽位，不输出 SteamID。仅在本地查看原始录像时可加 `--names` 附带昵称。个人结果请留在本机。
+The original evaluation used 240 later matches and 1,990 eligible player-match observations on 5E Mirage. A player could appear in more than one split. These results describe pre-match rating estimation on that population. They do not establish long-term ability or detect cheating.
 
-## 分数解读
+## Research materials
 
-结果为按 `pred_elo` 降序排列的 JSON 数组。每个对象对应一个槽位。
+**LevelNet for CS2 — Estimating Pre-Match Elo from a Single Demo with Multi-Scale Behavioral Sequences**
 
-| 字段 | 含义 |
-|---|---|
-| `slot`、`team_first` | 从 0 开始的场内槽位及初始阵营。不能用槽位关联不同比赛 |
-| `pred_elo` | 模型估计的该场赛前绝对分 |
-| `pred_rel` | 独立回归的相对分，训练目标为本人赛前分减去本场有效席位的赛前均分（含本人） |
-| `kills`、`deaths`、`dmg` | 提取器记录的击杀、死亡、伤害汇总 |
-| `n_win`、`n_clip` | 有效轨迹窗口数与交火片段数，前者不表示胜局数 |
+CamarilloG · [Technical report in Chinese with English abstract](paper/LevelNet.zh-CN.md)
 
-两个预测头独立回归。相对分不要求同场加总为零，也不等于绝对预测减去同场预测均值。
-
-## 模型与验证
-
-三个输入分支分别处理 8 Hz 轨迹、64 Hz 交火片段和回合汇总。卷积编码器提取局部时序特征，4 层、6 头、隐藏维度 192 的 Transformer 在单名玩家范围内聚合。训练时随机保留约 40% 至 100% 的在场回合，推理时使用整场并按窗口上限采样。
-
-| 版本 | 测试 RMSE | 平均绝对误差 | Pearson 相关 |
-|---|---:|---:|---:|
-| v1-crop40（本仓权重，训练回报） | 190.6 | 148.0 | 0.890 |
-| v1-full-e12（无裁剪对照，未附权重） | 196.4 | 151.8 | 0.884 |
-
-评估使用 240 场、1,990 个有效玩家场次。训练集和测试集按对局时间划分，部分玩家重复出现。裁剪组指标来自原训练回报，仓库没有完整评估集，不能在本仓独立复算该指标。高低分段偏差、对手水平和单场波动都可能影响预测。跨地图、跨平台及定级对局未验证。
-
-本地回归覆盖两场 DEM 与对应 v1 特征，以及另外三场已缓存预测的特征。两项分数保留一位小数后均一致。离线测试使用合成输入，不含玩家数据。
-
-## 文件与边界
-
-- [推理入口](levelnet/__main__.py) · [特征提取](levelnet/features.py) · [模型](levelnet/model.py) · [预处理与预测](levelnet/predict.py)
-- [模型文件校验值](models/v1-crop40/SHA256SUMS) · [离线测试](tests/test_inference.py)
-- 本仓只提供推理。训练流水线、原始录像、玩家标签、数据仓库连接信息均未纳入。请仅处理有权使用的本地录像。
+The report covers demo parsing, event alignment, temporal encoders, all 3,333,314 parameters and the evaluation protocol. This package contains [feature extraction](levelnet/features.py), [model code](levelnet/model.py), [CPU inference](levelnet/predict.py), pretrained weights and synthetic tests. It excludes the private match data, player labels and training pipeline. You can reproduce inference on your own demos. The original benchmark requires the held-out data.

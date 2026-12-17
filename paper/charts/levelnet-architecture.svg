@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="378" viewBox="0 0 500 172" role="img"><title>三条分支各自编码，整场按单名玩家聚合并同时输出绝对分和相对分</title>
+<rect x="0" y="0" width="500" height="172" fill="#F3F7FA"/>
+<text x="12" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">01   解析</text>
+<text x="102" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">02   局部编码</text>
+<text x="304" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">03   整场融合</text>
+<text x="418" y="16" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">04   输出</text>
+<line x1="12" y1="24" x2="488" y2="24" stroke="#C8D7E0" stroke-width="0.75"/>
+<rect x="12" y="68" width="63" height="54" fill="#112E48"/>
+<text x="43.5" y="88" text-anchor="middle" fill="#FFFFFF" font-family="Calibri,Arial,sans-serif" font-size="13" font-weight="700">DEMO</text>
+<text x="43.5" y="106" text-anchor="middle" fill="#B5DCD9" font-family="Consolas,monospace" font-size="9" font-weight="400">64 tick</text>
+<line x1="75" y1="95" x2="87" y2="95" stroke="#566C80" stroke-width="0.75"/>
+<line x1="87" y1="51" x2="87" y2="139" stroke="#566C80" stroke-width="0.75"/>
+<line x1="87" y1="51" x2="100" y2="51" stroke="#566C80" stroke-width="1"/>
+<line x1="96.8" y1="48.4" x2="100" y2="51" stroke="#566C80" stroke-width="1"/>
+<line x1="96.8" y1="53.6" x2="100" y2="51" stroke="#566C80" stroke-width="1"/>
+<rect x="103" y="34" width="148" height="34" fill="#DFF1EE"/>
+<rect x="103" y="34" width="2.5" height="34" fill="#007875"/>
+<text x="112" y="49" text-anchor="start" fill="#007875" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.6" font-weight="700">移动轨迹</text>
+<text x="112" y="61" text-anchor="start" fill="#007875" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8" font-weight="400">8 Hz</text>
+<text x="243" y="54" text-anchor="end" fill="#112E48" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.8" font-weight="700">3 层卷积</text>
+<line x1="251" y1="51" x2="287" y2="51" stroke="#007875" stroke-width="0.75"/>
+<text x="269" y="47" text-anchor="middle" fill="#007875" font-family="Consolas,monospace" font-size="8" font-weight="400">192</text>
+<line x1="87" y1="95" x2="100" y2="95" stroke="#566C80" stroke-width="1"/>
+<line x1="96.8" y1="92.4" x2="100" y2="95" stroke="#566C80" stroke-width="1"/>
+<line x1="96.8" y1="97.6" x2="100" y2="95" stroke="#566C80" stroke-width="1"/>
+<rect x="103" y="78" width="148" height="34" fill="#FBECE4"/>
+<rect x="103" y="78" width="2.5" height="34" fill="#AE4825"/>
+<text x="112" y="93" text-anchor="start" fill="#AE4825" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.6" font-weight="700">交火片段</text>
+<text x="112" y="105" text-anchor="start" fill="#AE4825" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8" font-weight="400">64 Hz</text>
+<text x="243" y="98" text-anchor="end" fill="#112E48" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.8" font-weight="700">4 层卷积</text>
+<line x1="251" y1="95" x2="287" y2="95" stroke="#AE4825" stroke-width="0.75"/>
+<text x="269" y="91" text-anchor="middle" fill="#AE4825" font-family="Consolas,monospace" font-size="8" font-weight="400">192</text>
+<line x1="87" y1="139" x2="100" y2="139" stroke="#566C80" stroke-width="1"/>
+<line x1="96.8" y1="136.4" x2="100" y2="139" stroke="#566C80" stroke-width="1"/>
+<line x1="96.8" y1="141.6" x2="100" y2="139" stroke="#566C80" stroke-width="1"/>
+<rect x="103" y="122" width="148" height="34" fill="#EBECF7"/>
+<rect x="103" y="122" width="2.5" height="34" fill="#505C9A"/>
+<text x="112" y="137" text-anchor="start" fill="#505C9A" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.6" font-weight="700">回合汇总</text>
+<text x="112" y="149" text-anchor="start" fill="#505C9A" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8" font-weight="400">每回合</text>
+<text x="243" y="142" text-anchor="end" fill="#112E48" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.8" font-weight="700">2 层全连接</text>
+<line x1="251" y1="139" x2="287" y2="139" stroke="#505C9A" stroke-width="0.75"/>
+<text x="269" y="135" text-anchor="middle" fill="#505C9A" font-family="Consolas,monospace" font-size="8" font-weight="400">192</text>
+<line x1="287" y1="51" x2="287" y2="139" stroke="#566C80" stroke-width="0.75"/>
+<line x1="287" y1="95" x2="301" y2="95" stroke="#566C80" stroke-width="1"/>
+<line x1="297.8" y1="92.4" x2="301" y2="95" stroke="#566C80" stroke-width="1"/>
+<line x1="297.8" y1="97.6" x2="301" y2="95" stroke="#566C80" stroke-width="1"/>
+<rect x="304" y="51" width="88" height="88" fill="#112E48"/>
+<text x="348" y="70" text-anchor="middle" fill="#DCF1F0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8" font-weight="400">类型与回合嵌入</text>
+<line x1="311" y1="78" x2="385" y2="78" stroke="#5F7890" stroke-width="0.75"/>
+<text x="348" y="95" text-anchor="middle" fill="#FFFFFF" font-family="Calibri,Arial,sans-serif" font-size="11.7" font-weight="700">Transformer</text>
+<text x="348" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.6" font-weight="700">4 层  /  6 头</text>
+<text x="348" y="129" text-anchor="middle" fill="#B4DEDB" font-family="Calibri,Arial,sans-serif" font-size="8.8" font-weight="700">CLS  ·  192</text>
+<line x1="392" y1="95" x2="403" y2="95" stroke="#566C80" stroke-width="0.75"/>
+<line x1="403" y1="70" x2="403" y2="120" stroke="#566C80" stroke-width="0.75"/>
+<line x1="403" y1="70" x2="414" y2="70" stroke="#566C80" stroke-width="1"/>
+<line x1="410.8" y1="67.4" x2="414" y2="70" stroke="#566C80" stroke-width="1"/>
+<line x1="410.8" y1="72.6" x2="414" y2="70" stroke="#566C80" stroke-width="1"/>
+<rect x="417" y="51" width="71" height="38" fill="#FFFFFF"/>
+<text x="452.5" y="68" text-anchor="middle" fill="#112E48" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="10" font-weight="700">绝对分</text>
+<text x="452.5" y="81" text-anchor="middle" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="400">个人赛前分</text>
+<line x1="403" y1="120" x2="414" y2="120" stroke="#566C80" stroke-width="1"/>
+<line x1="410.8" y1="117.4" x2="414" y2="120" stroke="#566C80" stroke-width="1"/>
+<line x1="410.8" y1="122.6" x2="414" y2="120" stroke="#566C80" stroke-width="1"/>
+<rect x="417" y="101" width="71" height="38" fill="#FFFFFF"/>
+<text x="452.5" y="118" text-anchor="middle" fill="#112E48" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="10" font-weight="700">相对分</text>
+<text x="452.5" y="131" text-anchor="middle" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="400">与局均值之差</text>
+</svg>

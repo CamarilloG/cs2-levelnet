@@ -1,4 +1,4 @@
-"""v1-crop40 的确定性推理，训练时的随机回合裁剪在这里关闭。"""
+"""v1 的确定性推理，训练时的随机回合裁剪在这里关闭。"""
 
 import json
 from pathlib import Path
@@ -6,18 +6,21 @@ from pathlib import Path
 import numpy as np
 import torch
 
+from . import DEFAULT_MODEL, MODELS
 from .inputs import ARRAYS
 from .model import (
     CLIP_LEN, CLIP_YAW, ELO_MU, ELO_SD, MAXC, MAXR, MAXW, REL_SD,
     TRAJ_ROUND, TRAJ_YAW, WIN, LevelNet, yaw_to_sincos,
 )
 
-MODEL_DIR = Path(__file__).resolve().parents[1] / "models" / "v1-crop40"
+MODEL_ROOT = Path(__file__).resolve().parents[1] / "models"
 
 
-def predict(arrays, meta, display):
+def predict(arrays, meta, display, *, model_name=DEFAULT_MODEL):
     """输入由 read_match 校验。display 中的昵称只在模型算完后附加。"""
-    model_dir = MODEL_DIR
+    if model_name not in MODELS:
+        raise ValueError("未知的 v1 权重版本")
+    model_dir = MODEL_ROOT / model_name
     norm_raw = json.loads((model_dir / "norm.json").read_text(encoding="utf-8"))
     norm = {k: (np.array(v[0], np.float32), np.array(v[1], np.float32)) for k, v in norm_raw.items()}
     wv = json.loads((model_dir / "weapons.json").read_text(encoding="utf-8"))

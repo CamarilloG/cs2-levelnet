@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="308" viewBox="0 0 500 140" role="img"><title>时序编码器的卷积长度序列与双池化投影</title>
+<rect x="0" y="0" width="500" height="140" fill="#F3F7FA"/>
+<text x="12" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">时间步</text>
+<text x="83" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">输入</text>
+<text x="144" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">卷积 1</text>
+<text x="209" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">卷积 2</text>
+<text x="274" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">卷积 3</text>
+<text x="339" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">卷积 4</text>
+<text x="421" y="17" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.3" font-weight="700">双池化与投影</text>
+<line x1="12" y1="24" x2="488" y2="24" stroke="#C8D7E0" stroke-width="0.75"/>
+<text x="13" y="53" text-anchor="start" fill="#007875" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.7" font-weight="700">轨迹</text>
+<rect x="71" y="34.0" width="42" height="32" fill="#DFF1EE"/>
+<text x="92" y="53.6" text-anchor="middle" fill="#007875" font-family="Consolas,monospace" font-size="10" font-weight="400">64</text>
+<line x1="114" y1="50" x2="132" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="128.8" y1="47.4" x2="132" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="128.8" y1="52.6" x2="132" y2="50" stroke="#007875" stroke-width="1"/>
+<rect x="136" y="36.0" width="42" height="28" fill="#DFF1EE"/>
+<text x="157" y="53.6" text-anchor="middle" fill="#007875" font-family="Consolas,monospace" font-size="10" font-weight="400">32</text>
+<line x1="179" y1="50" x2="197" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="193.8" y1="47.4" x2="197" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="193.8" y1="52.6" x2="197" y2="50" stroke="#007875" stroke-width="1"/>
+<rect x="201" y="38.0" width="42" height="24" fill="#DFF1EE"/>
+<text x="222" y="53.6" text-anchor="middle" fill="#007875" font-family="Consolas,monospace" font-size="10" font-weight="400">16</text>
+<line x1="244" y1="50" x2="262" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="258.8" y1="47.4" x2="262" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="258.8" y1="52.6" x2="262" y2="50" stroke="#007875" stroke-width="1"/>
+<rect x="266" y="40.0" width="42" height="20" fill="#DFF1EE"/>
+<text x="287" y="53.6" text-anchor="middle" fill="#007875" font-family="Consolas,monospace" font-size="10" font-weight="400">8</text>
+<line x1="309" y1="50" x2="413" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="409.8" y1="47.4" x2="413" y2="50" stroke="#007875" stroke-width="1"/>
+<line x1="409.8" y1="52.6" x2="413" y2="50" stroke="#007875" stroke-width="1"/>
+<rect x="416" y="34" width="72" height="32" fill="#112E48"/>
+<text x="452" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.1" font-weight="700">384 → 192</text>
+<text x="13" y="98" text-anchor="start" fill="#AE4825" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.7" font-weight="700">交火</text>
+<rect x="71" y="77.0" width="42" height="36" fill="#FBECE4"/>
+<text x="92" y="98.6" text-anchor="middle" fill="#AE4825" font-family="Consolas,monospace" font-size="10" font-weight="400">320</text>
+<line x1="114" y1="95" x2="132" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="128.8" y1="92.4" x2="132" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="128.8" y1="97.6" x2="132" y2="95" stroke="#AE4825" stroke-width="1"/>
+<rect x="136" y="79.0" width="42" height="32" fill="#FBECE4"/>
+<text x="157" y="98.6" text-anchor="middle" fill="#AE4825" font-family="Consolas,monospace" font-size="10" font-weight="400">160</text>
+<line x1="179" y1="95" x2="197" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="193.8" y1="92.4" x2="197" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="193.8" y1="97.6" x2="197" y2="95" stroke="#AE4825" stroke-width="1"/>
+<rect x="201" y="81.0" width="42" height="28" fill="#FBECE4"/>
+<text x="222" y="98.6" text-anchor="middle" fill="#AE4825" font-family="Consolas,monospace" font-size="10" font-weight="400">80</text>
+<line x1="244" y1="95" x2="262" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="258.8" y1="92.4" x2="262" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="258.8" y1="97.6" x2="262" y2="95" stroke="#AE4825" stroke-width="1"/>
+<rect x="266" y="83.0" width="42" height="24" fill="#FBECE4"/>
+<text x="287" y="98.6" text-anchor="middle" fill="#AE4825" font-family="Consolas,monospace" font-size="10" font-weight="400">40</text>
+<line x1="309" y1="95" x2="327" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="323.8" y1="92.4" x2="327" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="323.8" y1="97.6" x2="327" y2="95" stroke="#AE4825" stroke-width="1"/>
+<rect x="331" y="85.0" width="42" height="20" fill="#FBECE4"/>
+<text x="352" y="98.6" text-anchor="middle" fill="#AE4825" font-family="Consolas,monospace" font-size="10" font-weight="400">20</text>
+<line x1="374" y1="95" x2="413" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="409.8" y1="92.4" x2="413" y2="95" stroke="#AE4825" stroke-width="1"/>
+<line x1="409.8" y1="97.6" x2="413" y2="95" stroke="#AE4825" stroke-width="1"/>
+<rect x="416" y="79" width="72" height="32" fill="#112E48"/>
+<text x="452" y="98" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="9.1" font-weight="700">384 → 192</text>
+<text x="12" y="130" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.6" font-weight="400">每层通道数 192     /     卷积核 5     /     步幅 2     /     填充 2</text>
+</svg>

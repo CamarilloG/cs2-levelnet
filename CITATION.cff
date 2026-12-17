@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the LevelNet software and the accompanying technical report."
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+title: "CS2 LevelNet v1"
+authors:
+  - name: "CamarilloG"
+repository-code: "https://github.com/CamarilloG/cs2-levelnet"
+keywords:
+  - Counter-Strike 2
+  - demo analysis
+  - Elo prediction
+  - player skill estimation
+references:
+  - type: report
+    title: "LevelNet for CS2 — Estimating Pre-Match Elo from a Single Demo with Multi-Scale Behavioral Sequences"
+    authors:
+      - name: "CamarilloG"
+    url: "https://github.com/CamarilloG/cs2-levelnet/blob/v1.0.0/paper/LevelNet.zh-CN.md"

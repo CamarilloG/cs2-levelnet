@@ -1,6 +1,7 @@
 """在本地读取 CS2 录像或 v1 特征并输出匿名席位评分。"""
 
 import argparse
+from . import DEFAULT_MODEL, MODELS
 import json
 from pathlib import Path
 from pickle import UnpicklingError
@@ -19,6 +20,7 @@ def main(argv=None):
     parser.add_argument("--names", action="store_true",
                         help="附加本地录像中的昵称，仅适用于 .dem")
     parser.add_argument("--output", type=Path, help="另存为新的 .json 文件，不覆盖已有文件")
+    parser.add_argument("--model", choices=MODELS, default=DEFAULT_MODEL, help="选择权重，默认 v1-crop40")
     args = parser.parse_args(argv)
     if args.output:
         if args.output.suffix.lower() != ".json":
@@ -32,7 +34,7 @@ def main(argv=None):
         from .inputs import read_match
         data = read_match(args.input, map_name=args.map_name, names=args.names)
         from .predict import predict
-        result = predict(*data)
+        result = predict(*data, model_name=args.model)
         payload = json.dumps(result, ensure_ascii=False, allow_nan=False, indent=2)
         if args.output:
             with args.output.open("x", encoding="utf-8") as out:

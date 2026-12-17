@@ -11,31 +11,10 @@ from unittest.mock import patch
 import numpy as np
 
 from levelnet.__main__ import main
-from levelnet.features import CLIP_FEATS, ROUND_FEATS, TRAJ_FEATS
+from levelnet.example import synthetic_match
+from levelnet.features import TRAJ_FEATS
 from levelnet.inputs import read_match
 from levelnet.predict import predict
-
-
-def synthetic_match():
-    """两个模拟席位，第一个含交火片段，第二个无片段。"""
-    meta = dict(
-        version="v1", map_name="de_mirage", tick_s=1 / 64, traj_step=8,
-        slot_team_first=[2, 3], weapon_vocab=[""], traj_feats=TRAJ_FEATS,
-        clip_feats=CLIP_FEATS, round_feats=ROUND_FEATS, sigs=["fake-a", "fake-b"],
-    )
-    traj = np.zeros((2, 128, 30), np.float16)
-    traj[:, :, 13] = 1
-    traj[1, 64:, 13] = 0
-    traj[:, :, 26] = np.repeat([0, 1], 64)
-    rounds = np.zeros((2, 2, 32), np.float32)
-    rounds[:, :, 0] = 1
-    rounds[0, 0, 3] = 1
-    arrays = dict(
-        traj=traj, traj_weapon=np.zeros((2, 128), np.int16), rounds=rounds,
-        clips=np.zeros((8, 30), np.float16), clip_weapon=np.zeros(8, np.int16),
-        clip_index=np.array([[0, 0, 8, 0]], np.int32),
-    )
-    return arrays, meta
 
 
 class LevelNetTests(unittest.TestCase):
@@ -120,6 +99,22 @@ class LevelNetTests(unittest.TestCase):
         self.assertEqual(err.exception.code, 2)
         self.assertEqual(out.read_text(encoding="utf-8"), "原始内容")
 
+
+    def test_model_choices(self):
+        from levelnet import MODELS, DEFAULT_MODEL
+        path = self.save()
+        results = {}
+        for version in MODELS:
+            out = path.parent / (version + ".json")
+            main([str(path), "--model", version, "--output", str(out)])
+            results[version] = json.loads(out.read_text(encoding="utf8"))
+        self.assertEqual(len(results), 3)
+        self.assertEqual(results[DEFAULT_MODEL], predict(*read_match(path)))
+        self.assertEqual(len({rows[0]["pred_elo"] for rows in results.values()}), 3)
+
+    def test_model_choices_closed(self):
+        with self.assertRaises(ValueError):
+            predict(*read_match(self.save()), model_name="../unlisted")
 
 if __name__ == "__main__":
     unittest.main()

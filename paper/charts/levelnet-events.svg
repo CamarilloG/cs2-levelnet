@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="323" viewBox="0 0 500 147" role="img"><title>第一回合一个交火片段的九个事件时刻及前后保留时间</title>
+<rect x="0" y="0" width="500" height="147" fill="#F3F7FA"/>
+<rect x="21.0" y="38" width="142.12987012987014" height="46" fill="#DFF1EE"/>
+<text x="92.06493506493507" y="24" text-anchor="middle" fill="#007875" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.6" font-weight="700">前置 48 刻</text>
+<line x1="21.0" y1="29" x2="162.12987012987014" y2="29" stroke="#007875" stroke-width="1.3"/>
+<rect x="163.12987012987014" y="38" width="266.4935064935065" height="46" fill="#DAE5ED"/>
+<text x="296.3766233766234" y="24" text-anchor="middle" fill="#112E48" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.6" font-weight="700">事件范围 90 刻</text>
+<line x1="163.12987012987014" y1="29" x2="428.62337662337666" y2="29" stroke="#112E48" stroke-width="1.3"/>
+<rect x="429.62337662337666" y="38" width="47.37662337662334" height="46" fill="#FBECE4"/>
+<text x="453.31168831168833" y="24" text-anchor="middle" fill="#AE4825" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="700">后置 16 刻</text>
+<line x1="429.62337662337666" y1="29" x2="476.0" y2="29" stroke="#AE4825" stroke-width="1.3"/>
+<line x1="21.0" y1="80" x2="21.0" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="44.688311688311686" y1="80" x2="44.688311688311686" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="68.37662337662337" y1="80" x2="68.37662337662337" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="92.06493506493507" y1="80" x2="92.06493506493507" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="115.75324675324676" y1="80" x2="115.75324675324676" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="139.44155844155844" y1="80" x2="139.44155844155844" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="163.12987012987014" y1="80" x2="163.12987012987014" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="186.8181818181818" y1="80" x2="186.8181818181818" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="210.5064935064935" y1="80" x2="210.5064935064935" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="234.1948051948052" y1="80" x2="234.1948051948052" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="257.8831168831169" y1="80" x2="257.8831168831169" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="281.57142857142856" y1="80" x2="281.57142857142856" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="305.2597402597403" y1="80" x2="305.2597402597403" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="328.94805194805195" y1="80" x2="328.94805194805195" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="352.6363636363636" y1="80" x2="352.6363636363636" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="376.32467532467535" y1="80" x2="376.32467532467535" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="400.012987012987" y1="80" x2="400.012987012987" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="423.7012987012987" y1="80" x2="423.7012987012987" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="447.3896103896104" y1="80" x2="447.3896103896104" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="471.0779220779221" y1="80" x2="471.0779220779221" y2="84" stroke="#566C80" stroke-width="0.45"/>
+<line x1="164.6103896103896" y1="49" x2="164.6103896103896" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="164.6103896103896" cy="49" r="2.25" fill="#AE4825"/>
+<line x1="226.7922077922078" y1="64" x2="226.7922077922078" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="226.7922077922078" cy="64" r="2.25" fill="#007875"/>
+<line x1="277.12987012987014" y1="49" x2="277.12987012987014" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="277.12987012987014" cy="49" r="2.25" fill="#007875"/>
+<line x1="297.8571428571429" y1="64" x2="297.8571428571429" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="297.8571428571429" cy="64" r="2.25" fill="#007875"/>
+<line x1="327.46753246753246" y1="49" x2="327.46753246753246" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="327.46753246753246" cy="49" r="2.25" fill="#007875"/>
+<line x1="377.80519480519484" y1="64" x2="377.80519480519484" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="377.80519480519484" cy="64" r="2.25" fill="#007875"/>
+<line x1="383.72727272727275" y1="49" x2="383.72727272727275" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="383.72727272727275" cy="49" r="2.25" fill="#007875"/>
+<line x1="410.3766233766234" y1="64" x2="410.3766233766234" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="410.3766233766234" cy="64" r="2.25" fill="#007875"/>
+<line x1="428.14285714285717" y1="49" x2="428.14285714285717" y2="84" stroke="#112E48" stroke-width="1.15"/>
+<circle cx="428.14285714285717" cy="49" r="2.25" fill="#AE4825"/>
+<line x1="21" y1="84" x2="477" y2="84" stroke="#112E48" stroke-width="0.75"/>
+<line x1="22.48051948051948" y1="84" x2="22.48051948051948" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="22.48051948051948" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">0</text>
+<line x1="164.6103896103896" y1="84" x2="164.6103896103896" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="164.6103896103896" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">48</text>
+<line x1="226.7922077922078" y1="84" x2="226.7922077922078" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="226.7922077922078" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">69</text>
+<line x1="277.12987012987014" y1="84" x2="277.12987012987014" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="277.12987012987014" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">86</text>
+<line x1="327.46753246753246" y1="84" x2="327.46753246753246" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="327.46753246753246" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">103</text>
+<line x1="377.80519480519484" y1="84" x2="377.80519480519484" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="377.80519480519484" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">120</text>
+<line x1="428.14285714285717" y1="84" x2="428.14285714285717" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="428.14285714285717" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">137</text>
+<line x1="475.5194805194805" y1="84" x2="475.5194805194805" y2="88" stroke="#112E48" stroke-width="0.75"/>
+<text x="475.5194805194805" y="99" text-anchor="middle" fill="#112E48" font-family="Consolas,monospace" font-size="8.6" font-weight="400">153</text>
+<text x="21" y="116" text-anchor="start" fill="#566C80" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.1" font-weight="400">片段内相对刻</text>
+<text x="477" y="116" text-anchor="end" fill="#275773" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="8.5" font-weight="700">有效 154 步    /    补齐 166 步</text>
+<rect x="21" y="125" width="456" height="8" fill="#C8D7E0"/>
+<rect x="21" y="125" width="219.45" height="8" fill="#007875"/>
+</svg>
